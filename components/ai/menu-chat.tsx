@@ -74,7 +74,7 @@ export default function MenuChat() {
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
   const [showSuggestions, setShowSuggestions] = useState(true);
-  const endRef = useRef<HTMLDivElement>(null);
+  const messagesContainerRef = useRef<HTMLDivElement>(null);
   const isFirstMount = useRef(true);
 
   useEffect(() => {
@@ -82,7 +82,8 @@ export default function MenuChat() {
       isFirstMount.current = false;
       return;
     }
-    endRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    const el = messagesContainerRef.current;
+    if (el) el.scrollTop = el.scrollHeight;
   }, [messages]);
 
   const handleSend = async (text: string) => {
@@ -100,7 +101,7 @@ export default function MenuChat() {
 
   return (
     <div className="bg-white border border-[#E8E0D5]">
-      <div className="h-[420px] overflow-y-auto p-6 space-y-5">
+      <div ref={messagesContainerRef} className="h-[420px] overflow-y-auto p-6 space-y-5">
         <AnimatePresence initial={false}>
           {messages.map((msg, i) => (
             <motion.div
@@ -148,7 +149,6 @@ export default function MenuChat() {
             </motion.div>
           )}
         </AnimatePresence>
-        <div ref={endRef} />
       </div>
 
       {showSuggestions && (
