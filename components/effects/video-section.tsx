@@ -63,6 +63,7 @@ export default function VideoSection({
       {!videoFailed && (
         <video
           ref={videoRef}
+          autoPlay
           muted
           loop
           playsInline

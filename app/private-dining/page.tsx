@@ -35,7 +35,7 @@ export default function PrivateDiningPage() {
   return (
     <main>
       <VideoSection
-        videoSrc="https://videos.pexels.com/video-files/3209828/3209828-uhd_2560_1440_25fps.mp4"
+        videoSrc="https://videos.pexels.com/video-files/3997799/3997799-hd_1920_1080_25fps.mp4"
         overlayColor="bg-[#1C3A2A]/65"
         fallbackColor="bg-[#1C3A2A]"
         minHeight="min-h-[70vh]"

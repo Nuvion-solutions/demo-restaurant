@@ -9,7 +9,7 @@ export default function Hero() {
   return (
     <>
       <VideoSection
-        videoSrc="https://videos.pexels.com/video-files/3776085/3776085-uhd_2560_1440_25fps.mp4"
+        videoSrc="https://videos.pexels.com/video-files/2097855/2097855-hd_1920_1080_30fps.mp4"
         overlayColor="bg-[#1C3A2A]/55"
         fallbackColor="bg-[#1C3A2A]"
         minHeight="min-h-screen"

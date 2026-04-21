@@ -13,7 +13,7 @@ export default function MenuPage() {
   return (
     <main>
       <VideoSection
-        videoSrc="https://videos.pexels.com/video-files/4253925/4253925-uhd_2560_1440_25fps.mp4"
+        videoSrc="https://videos.pexels.com/video-files/2097855/2097855-hd_1920_1080_30fps.mp4"
         overlayColor="bg-[#1C3A2A]/60"
         fallbackColor="bg-[#1C3A2A]"
         minHeight="min-h-[60vh]"

@@ -12,7 +12,7 @@ export default function AboutPage() {
   return (
     <main>
       <VideoSection
-        videoSrc="https://videos.pexels.com/video-files/3209211/3209211-uhd_2560_1440_25fps.mp4"
+        videoSrc="https://videos.pexels.com/video-files/2097855/2097855-hd_1920_1080_30fps.mp4"
         overlayColor="bg-[#1A1A1A]/60"
         fallbackColor="bg-[#1A1A1A]"
         minHeight="min-h-[65vh]"
